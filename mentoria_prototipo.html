@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentoria+ | Protótipo</title>
+  <style>
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #102033
+    }
+
+    a {
+      text-decoration: none
+    }
+
+    .top {
+      background: linear-gradient(135deg, #0d6efd, #5a35d6);
+      color: #fff;
+      padding: 28px 20px 70px
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 26px
+    }
+
+    .links {
+      display: flex;
+      gap: 20px
+    }
+
+    .links a {
+      color: #fff;
+      opacity: .95
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: 60px auto 0;
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 36px;
+      align-items: center
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, .16);
+      padding: 10px 14px;
+      border-radius: 999px;
+      display: inline-block
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.02;
+      margin: 18px 0
+    }
+
+    .hero p {
+      font-size: 19px;
+      color: #eaf2ff
+    }
+
+    .btn {
+      display: inline-block;
+      border-radius: 16px;
+      padding: 14px 18px;
+      font-weight: 700;
+      margin-right: 10px
+    }
+
+    .btn.white {
+      background: #fff;
+      color: #0d4fd6
+    }
+
+    .btn.out {
+      border: 1px solid rgba(255, 255, 255, .6);
+      color: #fff
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+      padding: 24px
+    }
+
+    .metric {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #eee;
+      padding: 14px 0
+    }
+
+    .metric:last-child {
+      border-bottom: 0
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: auto;
+      padding: 56px 20px
+    }
+
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px
+    }
+
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px
+    }
+
+    .grid4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px
+    }
+
+    h2 {
+      font-size: 34px;
+      margin: 0 0 24px
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid #d6dbe4;
+      border-radius: 14px;
+      margin: 7px 0
+    }
+
+    .save {
+      width: 100%;
+      border: 0;
+      background: #0d6efd;
+      color: #fff;
+      border-radius: 14px;
+      padding: 14px;
+      font-weight: 800
+    }
+
+    .score {
+      font-size: 46px;
+      font-weight: 900;
+      color: #0d6efd;
+      margin: 12px 0
+    }
+
+    .green {
+      background: #16a34a
+    }
+
+    .video {
+      font-size: 36px;
+      color: #0d6efd
+    }
+
+    .muted {
+      color: #64748b
+    }
+
+    .footer {
+      background: #111827;
+      color: #fff;
+      text-align: center;
+      padding: 25px
+    }
+
+    @media(max-width:800px) {
+
+      .hero,
+      .grid2,
+      .grid3,
+      .grid4 {
+        grid-template-columns: 1fr
+      }
+
+      .hero h1 {
+        font-size: 38px
+      }
+
+      .links {
+        display: none
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="top">
+    <div class="nav">
+      <div class="brand">Mentoria+</div>
+      <div class="links"><a href="#cadastros">Cadastros</a><a href="#matches">Matches</a><a href="#videos">Vídeos</a>
+      </div>
+    </div>
+    <div class="hero">
+      <div><span class="badge">Protótipo MVP</span>
+        <h1>Conecte mentores e mentorados por perfil.</h1>
+        <p>Cadastro, cruzamento de competências, trilha de vídeos e painel para acompanhar o programa.</p><a
+          class="btn white" href="#cadastros">Ver cadastros</a><a class="btn out" href="#matches">Testar match</a>
+      </div>
+      <div class="card">
+        <h3>Resumo do programa</h3>
+        <div class="metric"><span>Mentores</span><b>24</b></div>
+        <div class="metric"><span>Mentorados</span><b>68</b></div>
+        <div class="metric"><span>Mentorias ativas</span><b>31</b></div>
+        <div class="metric"><span>Compatibilidade média</span><b>84%</b></div>
+      </div>
+    </div>
+  </section>
+  <section id="cadastros" class="wrap">
+    <h2>Cadastros</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Cadastro de Mentor</h3>
+        <p class="muted">Experiência, competências, temas que domina, disponibilidade e formato.</p><input
+          placeholder="Nome do mentor"><input placeholder="Área de atuação"><input placeholder="Competências"><select>
+          <option>Online</option>
+          <option>Presencial</option>
+          <option>Híbrido</option>
+        </select><button class="save">Salvar mentor</button>
+      </div>
+      <div class="card">
+        <h3>Cadastro de Mentorado</h3>
+        <p class="muted">Objetivo, áreas de interesse, competências desejadas e disponibilidade.</p><input
+          placeholder="Nome do mentorado"><input placeholder="Objetivo"><input
+          placeholder="Competências desejadas"><select>
+          <option>Online</option>
+          <option>Presencial</option>
+          <option>Híbrido</option>
+        </select><button class="save">Salvar mentorado</button>
+      </div>
+    </div>
+  </section>
+  <section id="matches" class="wrap">
+    <h2>Sugestões de Match</h2>
+    <div class="grid3">
+      <div class="card">
+        <h3>Ana Martins → João Lima</h3>
+        <div class="score">92%</div>
+        <p>Liderança, comunicação e disponibilidade compatíveis.</p><button class="save green">Solicitar
+          mentoria</button>
+      </div>
+      <div class="card">
+        <h3>Carlos Souza → Marina Reis</h3>
+        <div class="score">87%</div>
+        <p>Gestão de projetos, carreira e formato online.</p><button class="save green">Solicitar mentoria</button>
+      </div>
+      <div class="card">
+        <h3>Beatriz Alves → Rafael Costa</h3>
+        <div class="score">81%</div>
+        <p>Power Platform, dados e melhoria de processos.</p><button class="save green">Solicitar mentoria</button>
+      </div>
+    </div>
+  </section>
+  <section id="videos" class="wrap">
+    <h2>Trilha de Vídeos</h2>
+    <div class="grid4">
+      <div class="card">
+        <div class="video">▶</div>
+        <h3>O que é mentoria?</h3>
+        <p class="muted">Introdução • 06 min</p>
+      </div>
+      <div class="card">
+        <div class="video">▶</div>
+        <h3>Papel do mentor</h3>
+        <p class="muted">Boas práticas • 09 min</p>
+      </div>
+      <div class="card">
+        <div class="video">▶</div>
+        <h3>Papel do mentorado</h3>
+        <p class="muted">Jornada • 08 min</p>
+      </div>
+      <div class="card">
+        <div class="video">▶</div>
+        <h3>Feedback</h3>
+        <p class="muted">Comunicação • 12 min</p>
+      </div>
+    </div>
+  </section>
+  <div class="footer">Mentoria+ • Protótipo visual</div>
+</body>
+
+</html>
